@@ -3,5 +3,5 @@ app = FastAPI()
 
 
 @app.get("/")
-async def welcome() -> dict:
-    return {"message": "Hello World"}
+async def welcome():
+    return "Hello! My name is Amirov Eduard!"
